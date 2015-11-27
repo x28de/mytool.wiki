@@ -4,7 +4,7 @@ Here is graphical [overview]( http://htmlpreview.github.io/?https://github.com/x
 
 Overviews of methods and fields:
 * [PresentationService](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/PresentationService.htm)
-* [CompositionWindow](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/CompositionWindow.htm)
+* [GraphPanel](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/GraphPanel.htm)
 * [TextEditorPanel](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/TextEditorPanel.htm)
 
 ***
