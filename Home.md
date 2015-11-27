@@ -12,6 +12,8 @@ Overviews of methods and fields:
 * [CentralityColoring](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/CentralityColoring.htm)
 * [CompositionWindow](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/CompositionWindow.htm)
 * [IntegrateNodes](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/IntegrateNodes.htm)
+* [GraphEdge](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/GraphEdge.htm)
+* [GraphNode](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/GraphNode.htm)
 * [MakeHTML](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/MakeHTML.htm)
 * [NewStuff](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/NewStuff.htm)
 * [SplitIntoNew](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/SplitIntoNew.htm)
