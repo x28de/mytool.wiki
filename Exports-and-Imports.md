@@ -16,7 +16,7 @@ For DenkWerkZeug, we consider a relationship as expandable if it is derived
 
 For exporting, we do not consider any relationships as expandable, all are mapped to "is related".
 
-For iMapping, we have to "fuse" some items with their headings into a single MyTool node's detail and label. This is done if
+For importing iMapping, we have to "fuse" some items with their headings into a single MyTool node's detail and label. This is done if
 * it is a single child,
 * and its parent's text is not very long, and 
 * it is not a parent itself; and
