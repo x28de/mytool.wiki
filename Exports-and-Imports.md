@@ -3,12 +3,12 @@
 For both iMapping and DenkWerkZeug, we offer a selection tree. We 
 * import selected subtrees,
 * import relations to/from unselected nodes in yellow
-* and include their hierarchical "ancestry" in pale color (see expandable relations below).
+* and include their expandable tree "ancestry" in pale color (see expandable relations below).
 
-From DWZ, import relations to/from unselected nodes only if they are not 1:n.
+From DWZ, we import relations to/from unselected nodes only if they are not of the expandable variety.
 
 ### Hierarchies and expandable relationships
-For both think tools, we had to decide how to map the hierarchies because they  are not the focus of MyTool
+For both think tools, we had to decide how to map the hierarchies because they are not the focus of MyTool
 
 For DenkWerkZeug, we consider a relationship as expandable if it is derived 
 * _by_ sub/superType or inverse,
