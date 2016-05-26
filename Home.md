@@ -1,10 +1,10 @@
 Welcome to the mytool wiki!
 
-SORRY I just noticed that my HTML5 Canvas pages are no longer displayed here. I need a new solution.
+SORRY I just noticed that my HTML5 Canvas pages are no longer displayed here. I need a new solution. In the meantime, looke here: http://x28hd.de/tool/overview.htm
 
-<strike>Here is graphical [overview]( http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/overview.htm) of all classes. Click on a node to see a summary and a link to the source file. Of course, this overview is powered by my tool itself :-) 
+<strike>Here is graphical [overview]( http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/overview.htm) of all classes. Click on a node to see a summary and a link to the source file. Of course, this overview is powered by my tool itself :-) </strike>
 
-Overviews of methods and fields:
+<strike>Overviews of methods and fields:
 * [PresentationService](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/PresentationService.htm)
 * [GraphPanel](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/GraphPanel.htm)
 * [TextEditorPanel](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/TextEditorPanel.htm)
