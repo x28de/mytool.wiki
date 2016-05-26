@@ -1,6 +1,8 @@
 Welcome to the mytool wiki!
 
-Here is graphical [overview]( http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/overview.htm) of all classes. Click on a node to see a summary and a link to the source file. Of course, this overview is powered by my tool itself :-) 
+SORRY I just noticed that my HTML5 Canvas pages are no longer displayed here. I need a new solution.
+
+<strike>Here is graphical [overview]( http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/overview.htm) of all classes. Click on a node to see a summary and a link to the source file. Of course, this overview is powered by my tool itself :-) 
 
 Overviews of methods and fields:
 * [PresentationService](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/PresentationService.htm)
@@ -19,3 +21,4 @@ Overviews of methods and fields:
 * [SplitIntoNew](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/SplitIntoNew.htm)
 * [TopicMapExporter](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/TopicMapExporter.htm)
 * [TopicMapStorer](http://htmlpreview.github.io/?https://github.com/x28de/mytool/blob/master/viz/TopicMapStorer.htm)
+</strike>
