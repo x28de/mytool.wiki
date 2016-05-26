@@ -3,16 +3,17 @@
 For both iMapping and DenkWerkZeug, we offer a selection tree. We 
 * import selected subtrees,
 * import relations to/from unselected nodes in yellow
-* and include their hierarchical "ancestry" in pale color
-(see expandable relations below).
+* and include their hierarchical "ancestry" in pale color (see expandable relations below).
+
 From DWZ, import relations to/from unselected nodes only if they are not 1:n.
 
 ### Hierarchies and expandable relationships
-For both other think tools, we had to decide how to map the hierarchies because they  are not the focus of MyTool
+For both think tools, we had to decide how to map the hierarchies because they  are not the focus of MyTool
 
 For DenkWerkZeug, we consider a relationship as expandable if it is derived 
-* by sub/superType or inverse,
-* from hasDetail, or from hasTagMember or has Term.
+* _by _sub/superType or inverse,
+* _from _hasDetail, or from hasTagMember or has Term.
+
 For importing from DWZ, we do not consider any relationships as expandable, all are mapped to "is related".
 
 For iMapping, we have to "fuse" some items with their headings into a single MyTool node's detail and label. This is done if
@@ -22,7 +23,21 @@ For iMapping, we have to "fuse" some items with their headings into a single MyT
 * its own detail is very short.
 
 Conversely on exporting, we split a node if
-* detail is not very short
+* its detail is not very short
 * and not identical to label
 
+### Layout
+* The current layout option is "like IKEA assembly Box", i.e., the user needs to assembe their node network from a squeezed collection. 
+* Maybe we will include another option "like planarity", i.e., in a single circle. 
+* We do NOT plan radial trees autolayout. The self-assembly is somehow useful for the thinking process, and furthermore it is mitigated because assistance is available through the "centrality heatmap" feature (tools menu).
 
+## Export Implementation
+For both tools, we read "stub" files included in the Jar executable. For XML, we write new things into a "delta" xml tree, and finally "merge" it with the stub.
+For iMapping, the new items are put into the INBOX. For DWZ, we leverage the KGIF import format (albeit very sloppily). 
+
+## Selection of formats
+iMapping an DenkWerkZeug were top priorities for import because I may use them myself as the big long-term storage "cupboard" while my own tool is more like the "table" where things are put for a temporary large overview. 
+I export to them because they currently don't allow me the input f simple files like my tool does. 
+
+I export to the Wordpress WXP format because this is my current long-term "cupboard". I import from Evernote because this is almost as important as MS OneNote but the latter is difficult to tap.
+  
