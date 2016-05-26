@@ -57,19 +57,34 @@ As import in the wider sense, a large variety of listable things is supported vi
 # Example imports/ exports
 
 This iMapping iMap
+
 ![](http://x28hd.de/tool/viz/imexdoc/imapsourcemap.png)
+
 and this DenkWerkZeug map 
+
 ![](http://x28hd.de/tool/viz/imexdoc/dwzsourcemap.png)
+
 were imported. The selection tree offered this choice
+
 ![](http://x28hd.de/tool/viz/imexdoc/imappick.png)
+
 and this, 
+
 ![](http://x28hd.de/tool/viz/imexdoc/dwzpick.png)
+
 respectively. The resulting MyTool maps were this 
+
 ![](http://x28hd.de/tool/viz/imexdoc/fromimap.png)
+
 and this.
+
 ![](http://x28hd.de/tool/viz/imexdoc/fromdwz.png)
+
 After reexporting, the maps were, of course not immediately pretty again: This 
+
 ![](http://x28hd.de/tool/viz/imexdoc/imapreexport.png)
+
 and this.
-![](http://x28hd.de/tool/viz/imexdoc/dwzdwzreexport.png)
+
+![](http://x28hd.de/tool/viz/imexdoc/dwzreexport.png)
  
