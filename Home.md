@@ -1,8 +1,6 @@
 Welcome to the mytool wiki!
 
-SORRY I just noticed that my HTML5 Canvas pages are no longer displayed here. I need a new solution. In the meantime, look here: http://x28hd.de/tool/viz/overview.htm
-
-<strike>Here is graphical [overview](http://x28hd.de/tool/viz/overview.htm) of all classes. Click on a node to see a summary and a link to the source file. Of course, this overview is powered by my tool itself :-) </strike>
+Here is graphical [overview](http://x28hd.de/tool/viz/overview.htm) of all classes. Click on a node to see a summary and mostly a link to the source file. Of course, this overview is powered by my tool itself :-) 
 
 Overviews of methods and fields:
 * [PresentationService](http://x28hd.de/tool/viz/PresentationService.htm)
