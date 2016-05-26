@@ -16,7 +16,7 @@ For DenkWerkZeug, we consider a relationship as expandable if it is derived
 
 For exporting, we do not consider any relationships as expandable, all are mapped to "is related".
 
-For importing iMapping, we have to "fuse" some items with their headings into a single MyTool node's detail and label. This is done if
+For importing from iMapping, we have to "fuse" some items with their headings into a single MyTool node's detail and label. This is done if
 * it is a single child,
 * and its parent's text is not very long, and 
 * it is not a parent itself; and
@@ -36,7 +36,7 @@ For both tools, we read "stub" files that are included in the Jar executable. Fo
 For iMapping, the new items are put into the INBOX. For DWZ, we leverage the KGIF import format (albeit very sloppily). 
 
 ### Selection of formats
-iMapping an DenkWerkZeug were top priorities for import because I may use them myself as the big long-term storage "cupboard" while my own tool is more like the "table" where things are put for a temporary large overview. 
+iMapping an DenkWerkZeug were top priorities for import because I may use them myself as the big long-term storage "cupboard" while my own tool is more like the "table" where things are put for a temporary large overview. (I hope they will one day offer my favorite map view as an alternate option...)
 I export to them because they currently don't allow me the input of simple text snippets like my tool does. 
 
 I export to the Wordpress WXP format because this is my current long-term "cupboard". I import from Evernote because this is almost as important as MS OneNote but the latter is difficult to tap.
