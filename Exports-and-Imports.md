@@ -37,7 +37,7 @@ For iMapping, the new items are put into the INBOX. For DWZ, we leverage the KGI
 
 ### Selection of formats
 iMapping an DenkWerkZeug were top priorities for import because I may use them myself as the big long-term storage "cupboard" while my own tool is more like the "table" where things are put for a temporary large overview. 
-I export to them because they currently don't allow me the input of simple files like my tool does. 
+I export to them because they currently don't allow me the input of simple text snippets like my tool does. 
 
 I export to the Wordpress WXP format because this is my current long-term "cupboard". I import from Evernote because this is almost as important as MS OneNote but the latter is difficult to tap.
 
