@@ -20,3 +20,5 @@ Overviews of methods and fields:
 * [TopicMapExporter](http://x28hd.de/tool/viz/TopicMapExporter.htm)
 * [TopicMapStorer](http://x28hd.de/tool/viz/TopicMapStorer.htm)
 
+***
+* [Exports and Imports](https://github.com/x28de/mytool/wiki/Exports-and-Imports)
