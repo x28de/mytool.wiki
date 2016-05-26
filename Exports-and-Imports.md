@@ -31,13 +31,25 @@ Conversely on exporting, we split a node if
 * Maybe we will include another option "like planarity", i.e., in a single circle. 
 * We do NOT plan radial trees autolayout. The self-assembly is somehow useful for the thinking process, and furthermore it is mitigated because assistance is available through the "centrality heatmap" feature (tools menu).
 
-## Export Implementation
-For both tools, we read "stub" files included in the Jar executable. For XML, we write new things into a "delta" xml tree, and finally "merge" it with the stub.
+### Export Implementation
+For both tools, we read "stub" files that are included in the Jar executable. For XML, we write new things into a "delta" xml tree, and finally "merge" it with the stub.
 For iMapping, the new items are put into the INBOX. For DWZ, we leverage the KGIF import format (albeit very sloppily). 
 
-## Selection of formats
+### Selection of formats
 iMapping an DenkWerkZeug were top priorities for import because I may use them myself as the big long-term storage "cupboard" while my own tool is more like the "table" where things are put for a temporary large overview. 
-I export to them because they currently don't allow me the input f simple files like my tool does. 
+I export to them because they currently don't allow me the input of simple files like my tool does. 
 
 I export to the Wordpress WXP format because this is my current long-term "cupboard". I import from Evernote because this is almost as important as MS OneNote but the latter is difficult to tap.
-  
+
+As export in the wider sense, we offer the 
+* interactive html (a half frozen snapshot) and the 
+* printable html (totally frozen but zoomable).
+
+As import in the wider sense, a large variety of listable things is supported via paste or drop, ranging from 
+* simple input lines, 
+* to CSV, 
+* to filelists whose files are 
+** either directly loaded (.txt or .htm) 
+** or clickable, 
+* to html snippets, 
+* to complete map clusters dragged and dropped from other MyTool windows. 
