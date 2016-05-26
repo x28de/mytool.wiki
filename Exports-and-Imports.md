@@ -11,8 +11,8 @@ From DWZ, import relations to/from unselected nodes only if they are not 1:n.
 For both think tools, we had to decide how to map the hierarchies because they  are not the focus of MyTool
 
 For DenkWerkZeug, we consider a relationship as expandable if it is derived 
-* _by _ sub/superType or inverse,
-* _from _ hasDetail, or from hasTagMember or hasTerm.
+* _by_ sub/superType or inverse,
+* _from_ hasDetail, or from hasTagMember or hasTerm.
 
 For exporting, we do not consider any relationships as expandable, all are mapped to "is related".
 
