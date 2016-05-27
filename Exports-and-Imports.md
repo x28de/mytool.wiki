@@ -20,7 +20,7 @@ For importing from iMapping, we have to "fuse" some items with their headings in
 * it is a single child,
 * and its parent's text is not very long, and 
 * it is not a parent itself; and
-* its own detail is very short.
+* its own detail is not very short.
 
 Conversely on exporting, we split a node if
 * its detail is not very short
@@ -49,8 +49,8 @@ As import in the wider sense, a large variety of listable things is supported vi
 * simple input lines, 
 * to CSV, 
 * to filelists whose files are 
-** either directly loaded (.txt or .htm) 
-** or clickable, 
+    * either directly loaded (.txt or .htm) 
+    * or clickable, 
 * to html snippets, 
 * to complete map clusters dragged and dropped from other MyTool windows. 
 
