@@ -1,4 +1,3 @@
-## Data Model
 Core of the data model are the two Hashtables nodes and edges  
   
 ### Synopsis of GraphNode/ GraphEdge fields  
