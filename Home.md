@@ -1,4 +1,4 @@
-Welcome to the mytool wiki!
+Welcome to the [mytool](http://x28hd.de/tool/) wiki!
 
 Here is graphical [overview](http://x28hd.de/tool/viz/overview.htm) of all classes. Click on a node to see a summary and mostly a link to the source file. Of course, this overview is powered by my tool itself :-) 
 
