@@ -1,6 +1,6 @@
 Welcome to the [mytool](http://x28hd.de/tool/) wiki!
 
-Here is graphical [overview](http://x28hd.de/tool/viz/overview.htm) of all classes. Click on a node to see a summary and mostly a link to the source file. Of course, this overview is powered by my tool itself :-) 
+Here is the [Javadoc](http://x28hd.de/tool/doc/index.html) of the Core classes. Here is graphical [overview](http://x28hd.de/tool/viz/overview.htm) of all <em>old</em> classes. Click on a node to see a summary and mostly a link to the source file. Of course, this overview is powered by my tool itself :-) 
 
 Overviews of methods and fields:
 * [PresentationService](http://x28hd.de/tool/viz/PresentationService.htm)
